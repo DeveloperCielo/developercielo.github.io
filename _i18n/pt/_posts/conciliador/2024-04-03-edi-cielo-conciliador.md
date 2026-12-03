@@ -1,5 +1,6 @@
 ---
-layout: manual
+layout: redirect
+redirect: https://docs.cielo.com.br
 title: Cielo Conciliador - Visão geral do produto
 description: Instruções EDI
 search: true
